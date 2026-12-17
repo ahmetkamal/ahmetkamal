@@ -10,13 +10,9 @@ I founded ChatType Ltd in the United Kingdom in 2024. I'm a full-stack and AI en
 
 [Website](https://chattype.ai) · [Docs](https://chattype.ai/docs) · [Changelog](https://chattype.ai/changelog) · [Feedback](https://github.com/chattypehq/chattype/issues)
 
-## Also building
-
-**Tabin**: a community-driven parking marketplace.
-
 ## Tech I work with
 
-React, Next.js, Node.js, TypeScript, PostgreSQL, AWS, Docker, OpenAI
+React, Next.js, Node.js, TypeScript, Python, PostgreSQL, AWS, Docker, OpenAI, Claude
 
 ## Connect
 
